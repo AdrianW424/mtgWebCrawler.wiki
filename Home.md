@@ -11,35 +11,46 @@ This container is based on the Docker image "marcelmittelstaedt/airflow" but has
 <br>
 Procedure (to start Docker container and get into it):
 <br>
+<br>
 `docker run -dit --name airflow -p 8080:8080 --net bigdatanet adrianw424/airflow:latest`
+<br>
 <br>
 `docker exec -it airflow bash`
 <br>
+<br>
 Access the container innards:
+<br>
 <br>
 `sudo su airflow`
 <br>
+<br>
 `cd`
+<br>
 <br>
 `cd airflow/dags`
 <br>
+<br>
 
 In this folder is the file "mtgcrawler.py" and the folder "libs". "mtgcrawler.py" contains the Airflow DAG, which can be edited. In the folder "libs" are the files "crawler.py" and "hiveMySQLLink.py". These are two scripts that are used by the DAG. "crawler.py" is the web crawler that extracts the desired data from the website and converts it into a CSV file. "hiveMySQLLink.py" contains a class with different functionalities that are used to transfer the data stored in Hive to a MySQL database.
-
+<br>
+<br>
 `cd`
-
+<br>
+<br>
 The folder "mtg" will be created in here if it does not already exist. The CSV file created by "crawler.py" with the extracted data is stored in this folder.
-
+<br>
+<br>
 What’s new in the container:
+<br>
 -	Installed Python3.6 modules:
 -       mysql-connector-python
 -	pyhive
 -	Installed Python3.9:
-Due to version problems of the Python library "asyncio" with Python3.6, Python3.9 had to be installed additionally. “asyncio” is required by “crawler.py” to work properly. The following modules were added to Python3.9:
--	aiohttp
--	asyncio
--	bs4
--	urllib3
+> Due to version problems of the Python library "asyncio" with Python3.6, Python3.9 had to be installed additionally. “asyncio” is required by “crawler.py” to work properly. The following modules were added to Python3.9:
+> > -	aiohttp
+> > -	asyncio
+> > -	bs4
+> > -	urllib3
 The previously mentioned folders and files
 
 ## hadoop
