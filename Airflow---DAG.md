@@ -9,14 +9,14 @@ In general, the DAG in this project is used to crawl data of MTG trading cards f
 # Tasks of the MTGCrawler DAG
 |Task-ID|Explanation|
 |-|-|
-|create_import_dir||
-|clear_import_dir||
-|run_python_crawler||
-|mkdir_hdfs_mtg_cards_basics_dir||
-|upload_cards_basics_to_hdfs||
-|create_cards_basics_table||
-|add_partition_cards_basics_table||
-|sql_create_database||
-|sql_query_drop_MTG_cards_basics||
-|sql_query_create_MTG_cards_basics||
-|hive_to_mysql||
+|create_import_dir|Creates a folder in the local airflow container named **mtg**|
+|clear_import_dir|Deletes all contents from the folder **mtg**|
+|run_python_crawler|Runs the python script _crawler.py_. The date is passed as a parameter. The script crawls the data and converts it into a CSV file. This file is stored in the previously created folder **mtg**|
+|mkdir_hdfs_mtg_cards_basics_dir|Creates several new folders in the HDFS file system. Their name is based, among other things, on the date|
+|upload_cards_basics_to_hdfs|Loads the previously created CSV file into the newly created subfolder in the HDFS file system|
+|create_cards_basics_table|Creates the table _cards_basics_ in Hive, which is then populated with the data from the CSV file. Partition data is added in the process|
+|add_partition_cards_basics_table|Creates a partition for the inserted data|
+|sql_create_database|Creates the database _mtg_ for MySQL|
+|sql_query_drop_MTG_cards_basics|Deletes the _cards_basics_ table if it already exists inside the database _mtg_|
+|sql_query_create_MTG_cards_basics|Creates the table _cards_basics_ in the database _mtg_|
+|hive_to_mysql|Exports the data from Hive to the end-user RDMS MySQL|
