@@ -12,7 +12,7 @@ This container is based on the Docker image "marcelmittelstaedt/airflow" but has
 Procedure (to start Docker container and get into it):
 <br>
 <br>
-`docker run -dit --name airflow -p 8080:8080 --net bigdatanet adrianw424/airflow:latest`
+````docker run -dit --name airflow -p 8080:8080 --net bigdatanet adrianw424/airflow:latest````
 <br>
 <br>
 `docker exec -it airflow bash`
@@ -47,10 +47,10 @@ What’s new in the container:
 > -	pyhive
 -	Installed Python3.9:
 > Due to version problems of the Python library "asyncio" with Python3.6, Python3.9 had to be installed additionally. “asyncio” is required by “crawler.py” to work properly. The following modules were added to Python3.9:
-> > -	aiohttp
-> > -	asyncio
-> > -	bs4
-> > -	urllib3
+> -	aiohttp
+> -	asyncio
+> -	bs4
+> -	urllib3
 The previously mentioned folders and files
 
 ## hadoop
