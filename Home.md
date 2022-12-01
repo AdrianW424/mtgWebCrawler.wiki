@@ -11,6 +11,9 @@ If you prefer reading a .docx document, you can download it [here](https://githu
 This container is based on the Docker image [marcelmittelstaedt/airflow](https://hub.docker.com/r/marcelmittelstaedt/airflow) but has been modified. It contains all scripts and applications important for the airflow DAG. Among them is the file of the DAG and some self-programmed libs that provide functionalities for crawling, information extraction and for connecting to Hive as well as MySQL. The detailed description of the used DAG operators can be found on the [GitHub wiki](https://github.com/AdrianW424/mtgWebCrawler/wiki/Airflow---DAG).
 <br>
 <br>
+The used airflow container can be found at adrianw424/airflow:latest.
+<br>
+<br>
 ### Procedure (to start Docker container and get into it):
 `docker run -dit --name airflow -p 8080:8080 --net bigdatanet adrianw424/airflow:latest`
 <br>
@@ -42,15 +45,75 @@ The folder "mtg" will be created in here if it does not already exist. The CSV f
 > - mysql-connector-python
 > - pyhive
 - Installed Python3.9:
-> Due to version problems of the Python library "asyncio" with Python3.6, Python3.9 had to be installed additionally. “asyncio” is required by “crawler.py” to work properly. The following modules were added to Python3.9:
+> Due to version problems of the Python library "asyncio" with Python3.6, Python3.9 had to be installed additionally. “asyncio” is required by [crawler.py](https://github.com/AdrianW424/mtgWebCrawler/blob/main/001_airflow/libs/crawler.py) to work properly. The following modules were added to Python3.9:
 > - aiohttp
 > - asyncio
 > - bs4
 > - urllib3
 - The previously mentioned folders and files
+<br>
 
 ## hadoop
 
+This container is completely based on the Docker image [marcelmittelstaedt/spark_base](https://hub.docker.com/r/marcelmittelstaedt/spark_base). The crawled data is copied from the airflow container and then imported into Hive.
+<br>
+<br>
+### Procedure (to start Docker container and get it work):
+`docker run -dit --name hadoop -p 8088:8088 -p 9870:9870 -p 9864:9864 -p 10000:10000 -p 8032:8032 -p 8030:8030 -p 8031:8031 -p 9000:9000 -p 8888:8888 --net bigdatanet adrianw424/hadoop:latest`
+<br>
+<br>
+`docker exec -it hadoop bash`
+<br>
+<br>
+`sudo su hadoop`
+<br>
+<br>
+`cd`
+<br>
+<br>
+`start-all.sh`
+<br>
+<br>
+`hiveserver2`
+<br>
+(Note that hiveserver2 should not be terminated. Otherwise, access to hive is not possible.)
+<br>
+<br>
+
 ## mysql
 
+This container is completely based on the official Docker image [mysql](https://hub.docker.com/_/mysql). To make the data accessible to users, it is imported into a database of RDMS MySQL. MySQL is in this container.
+<br>
+<br>
+### Procedure (to start Docker container and get it work):
+`docker run --name mysql -p 3306:3306 --net bigdatanet -e MYSQL_ROOT_PASSWORD=mysql -d adrianw424/mysql:latest`
+<br>
+<br>
+
 ## frontend
+
+This container is based on the Docker image [ubuntu:18.04](https://hub.docker.com/_/ubuntu), but it has been modified. It contains [scripts](https://github.com/AdrianW424/mtgWebCrawler/tree/main/004_frontend/webfrontend) for the front end of the application.
+<br>
+<br>
+### Procedure (to start Docker container and get it work):
+`docker run -dit --name frontend -p 5000:5000 --net bigdatanet adrianw424/frontend:latest`
+`docker exec -it frontend bash`
+`cd`
+`cd webfrontend`
+`python3.8 frontend.py`
+(Note that the development server should not be terminated. Otherwise, access to it is not possible.)
+Now you should be able to access the frontend, by typing “[IP-Address/External-IP]:5000” into your browser.
+<br>
+<br>
+### Access the container innards:
+`cd`
+`cd webfrontend`
+<br>
+<br>
+In this folder are the files "frontend.py", "MySQLHandler.py" and the folders "static" and "templates". "frontend.py" is the main script and contains the starting point for running the web server. "MySQLHandler.py" contains the class "MySQLHandler" which can be used to implement MySQL database accesses. The folder "static" contains static elements, in this case it contains the folder "styles" and in it again the file "style001.css". In "style001.css" design data for the displayed window are stored. The "templates" folder contains the "index.html" file. This contains information about the structure of the website and is called by "frontend.py".
+<br>
+<br>
+### What’s new in the container:
+-	Installed Python3.8 and some modules:
+-	flask
+-	mysql-connector-python
