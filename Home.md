@@ -127,6 +127,7 @@ This container is based on the Docker image [ubuntu:18.04](https://hub.docker.co
 `python3.8 frontend.py`
 <br>
 (Note that the development server should not be terminated. Otherwise, access to it is not possible.)
+<br>
 Now you should be able to access the frontend, by typing “[IP-Address/External-IP]:5000” into your browser.
 <br>
 <br>
