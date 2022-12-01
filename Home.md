@@ -4,6 +4,21 @@ The solution consists of 4 Docker containers, with different functionalities and
 <br>
 If you prefer reading a .docx document, you can download it [here](https://github.com/AdrianW424/mtgWebCrawler/blob/main/005_additional/Documentation/Doc-BigData.docx).
 <br>
+To access the repository click [here](https://github.com/AdrianW424/mtgWebCrawler).
+<br>
+<br>
+
+## Downloads
+Pull all necessary containers from Docker Hub:
+<br>
+<br>
+airflow: `docker pull adrianw424/airflow:latest`
+<br>
+hadoop: `docker pull adrianw424/hadoop:latest`
+<br>
+mysql: `docker pull adrianw424/mysql:latest`
+<br>
+frontend: `docker pull adrianw424/frontend:latest`
 <br>
 
 ## airflow
