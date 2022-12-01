@@ -6,14 +6,22 @@ If you prefer reading a .docx document, you can download it [here](https://githu
 
 ## airflow
 
-This container is based on the Docker image "marcelmittelstaedt/airflow" but has been modified. It contains all scripts and applications important for the airflow DAG. Among them is the file of the DAG and some self-programmed libs that provide functionalities for crawling, information extraction and for connecting to Hive as well as MySQL. The detailed description of the used DAG operators can be found on the [GitHub wiki] (https://github.com/AdrianW424/mtgWebCrawler/wiki/Airflow---DAG).
+This container is based on the Docker image "marcelmittelstaedt/airflow" but has been modified. It contains all scripts and applications important for the airflow DAG. Among them is the file of the DAG and some self-programmed libs that provide functionalities for crawling, information extraction and for connecting to Hive as well as MySQL. The detailed description of the used DAG operators can be found on the [GitHub wiki](https://github.com/AdrianW424/mtgWebCrawler/wiki/Airflow---DAG).
+<br>
 Procedure (to start Docker container and get into it):
+<br>
 `docker run -dit --name airflow -p 8080:8080 --net bigdatanet adrianw424/airflow:latest`
+<br>
 `docker exec -it airflow bash`
+<br>
 Access the container innards:
+<br>
 `sudo su airflow`
+<br>
 `cd`
+<br>
 `cd airflow/dags`
+<br>
 
 In this folder is the file "mtgcrawler.py" and the folder "libs". "mtgcrawler.py" contains the Airflow DAG, which can be edited. In the folder "libs" are the files "crawler.py" and "hiveMySQLLink.py". These are two scripts that are used by the DAG. "crawler.py" is the web crawler that extracts the desired data from the website and converts it into a CSV file. "hiveMySQLLink.py" contains a class with different functionalities that are used to transfer the data stored in Hive to a MySQL database.
 
