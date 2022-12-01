@@ -43,14 +43,14 @@ The folder "mtg" will be created in here if it does not already exist. The CSV f
 What’s new in the container:
 <br>
 -	Installed Python3.6 modules:
--       mysql-connector-python
--	pyhive
+> -     mysql-connector-python
+> -	pyhive
 -	Installed Python3.9:
 > Due to version problems of the Python library "asyncio" with Python3.6, Python3.9 had to be installed additionally. “asyncio” is required by “crawler.py” to work properly. The following modules were added to Python3.9:
--	aiohttp
--	asyncio
--	bs4
--	urllib3
+> > -	aiohttp
+> > -	asyncio
+> > -	bs4
+> > -	urllib3
 The previously mentioned folders and files
 
 ## hadoop
