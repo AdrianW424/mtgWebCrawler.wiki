@@ -24,6 +24,9 @@ frontend: `docker pull adrianw424/frontend:latest`
 <br>
 <br>
 
+## Requierement
+Create a bridge: `docker network create --driver bridge bigdatanet`
+
 ## airflow
 
 This container is based on the Docker image [marcelmittelstaedt/airflow](https://hub.docker.com/r/marcelmittelstaedt/airflow) but has been modified. It contains all scripts and applications important for the airflow DAG. Among them is the file of the DAG and some self-programmed libs that provide functionalities for crawling, information extraction and for connecting to Hive as well as MySQL. The detailed description of the used DAG operators can be found in the subitem [Airflow DAG](https://github.com/AdrianW424/mtgWebCrawler/wiki/Airflow---DAG).
