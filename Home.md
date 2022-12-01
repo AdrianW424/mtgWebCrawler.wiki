@@ -92,7 +92,7 @@ This container is completely based on the Docker image [marcelmittelstaedt/spark
 <br>
 `hiveserver2`
 <br>
-(Note that hiveserver2 should not be terminated. Otherwise, access to hive is not possible.)
+(Note that hiveserver2 should not be terminated. Otherwise, access to Hive is not possible.)
 <br>
 <br>
 
