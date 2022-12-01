@@ -11,9 +11,9 @@ In general, the DAG in this project is used to crawl data of MTG trading cards f
 # Tasks of the MTGCrawler DAG
 |Task-ID|Explanation|
 |-|-|
-|create_import_dir|Creates a folder in the local airflow container named **mtg**|
-|clear_import_dir|Deletes all contents from the folder **mtg**|
-|run_python_crawler|Runs the python script _crawler.py_. The date is passed as a parameter. The script crawls the data and converts it into a CSV file. This file is stored in the previously created folder **mtg**|
+|create_import_dir|Creates a folder in the local airflow container named _mtg_|
+|clear_import_dir|Deletes all contents from the folder _mtg_|
+|run_python_crawler|Runs the python script _crawler.py_. The date is passed as a parameter. The script crawls the data and converts it into a CSV file. This file is stored in the previously created folder _mtg_|
 |mkdir_hdfs_mtg_cards_basics_dir|Creates several new folders in the HDFS file system. Their name is based, among other things, on the date|
 |upload_cards_basics_to_hdfs|Loads the previously created CSV file into the newly created subfolder in the HDFS file system|
 |create_cards_basics_table|Creates the table _cards_basics_ in Hive, which is then populated with the data from the CSV file. Partition data is added in the process|
