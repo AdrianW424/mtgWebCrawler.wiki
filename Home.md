@@ -97,23 +97,34 @@ This container is based on the Docker image [ubuntu:18.04](https://hub.docker.co
 <br>
 ### Procedure (to start Docker container and get it work):
 `docker run -dit --name frontend -p 5000:5000 --net bigdatanet adrianw424/frontend:latest`
+<br>
+<br>
 `docker exec -it frontend bash`
+<br>
+<br>
 `cd`
+<br>
+<br>
 `cd webfrontend`
+<br>
+<br>
 `python3.8 frontend.py`
+<br>
 (Note that the development server should not be terminated. Otherwise, access to it is not possible.)
 Now you should be able to access the frontend, by typing “[IP-Address/External-IP]:5000” into your browser.
 <br>
 <br>
 ### Access the container innards:
 `cd`
+<br>
+<br>
 `cd webfrontend`
 <br>
 <br>
-In this folder are the files "frontend.py", "MySQLHandler.py" and the folders "static" and "templates". "frontend.py" is the main script and contains the starting point for running the web server. "MySQLHandler.py" contains the class "MySQLHandler" which can be used to implement MySQL database accesses. The folder "static" contains static elements, in this case it contains the folder "styles" and in it again the file "style001.css". In "style001.css" design data for the displayed window are stored. The "templates" folder contains the "index.html" file. This contains information about the structure of the website and is called by "frontend.py".
+In this folder are the files [frontend.py](https://github.com/AdrianW424/mtgWebCrawler/blob/main/004_frontend/webfrontend/frontend.py), [MySQLHandler.py](https://github.com/AdrianW424/mtgWebCrawler/blob/main/004_frontend/webfrontend/MySQLHandler.py) and the folders [static](https://github.com/AdrianW424/mtgWebCrawler/tree/main/004_frontend/webfrontend/static) and [templates](https://github.com/AdrianW424/mtgWebCrawler/tree/main/004_frontend/webfrontend/templates). [frontend.py](https://github.com/AdrianW424/mtgWebCrawler/blob/main/004_frontend/webfrontend/frontend.py) is the main script and contains the starting point for running the web server. [MySQLHandler.py](https://github.com/AdrianW424/mtgWebCrawler/blob/main/004_frontend/webfrontend/MySQLHandler.py) contains the class **MySQLHandler** which can be used to implement MySQL database accesses. The folder [static](https://github.com/AdrianW424/mtgWebCrawler/tree/main/004_frontend/webfrontend/static) contains static elements, in this case it contains the folder [styles](https://github.com/AdrianW424/mtgWebCrawler/tree/main/004_frontend/webfrontend/static/styles) and in it again the file [style001.css](https://github.com/AdrianW424/mtgWebCrawler/blob/main/004_frontend/webfrontend/static/styles/style001.css). In [style001.css](https://github.com/AdrianW424/mtgWebCrawler/blob/main/004_frontend/webfrontend/static/styles/style001.css) design data for the displayed window are stored. The [templates](https://github.com/AdrianW424/mtgWebCrawler/tree/main/004_frontend/webfrontend/templates) folder contains the [index.html](https://github.com/AdrianW424/mtgWebCrawler/blob/main/004_frontend/webfrontend/templates/index.html)file. This contains information about the structure of the website and is called by [frontend.py](https://github.com/AdrianW424/mtgWebCrawler/blob/main/004_frontend/webfrontend/frontend.py).
 <br>
 <br>
 ### What’s new in the container:
--	Installed Python3.8 and some modules:
--	flask
--	mysql-connector-python
+- Installed Python3.8 and some modules:
+- flask
+- mysql-connector-python
