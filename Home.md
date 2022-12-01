@@ -17,8 +17,6 @@ This container is based on the Docker image "marcelmittelstaedt/airflow" but has
 <br>
 <br>
 ### Access the container innards:
-<br>
-<br>
 `sudo su airflow`
 <br>
 <br>
@@ -38,7 +36,6 @@ The folder "mtg" will be created in here if it does not already exist. The CSV f
 <br>
 <br>
 ### What’s new in the container:
-
 - Installed Python3.6 modules:
 > - mysql-connector-python
 > - pyhive
