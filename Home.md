@@ -108,7 +108,7 @@ This container is completely based on the official Docker image [mysql](https://
 
 ## frontend
 
-This container is based on the Docker image [ubuntu:18.04](https://hub.docker.com/_/ubuntu), but it has been modified. It contains [scripts](https://github.com/AdrianW424/mtgWebCrawler/tree/main/004_frontend/webfrontend) for the front end of the application.
+This container is based on the Docker image [ubuntu:18.04](https://hub.docker.com/_/ubuntu), but it has been modified. It contains [scripts](https://github.com/AdrianW424/mtgWebCrawler/tree/main/004_frontend/webfrontend) for the frontend of the application.
 <br>
 <br>
 ### Procedure (to start Docker container and get it work):
