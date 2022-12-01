@@ -11,7 +11,7 @@ Do not forget to enable the respective ports in the firewall, otherwise access m
 <br>
 
 ## Downloads
-Pull all necessary containers from Docker Hub:
+Pull all necessary images from Docker Hub:
 <br>
 <br>
 airflow: `docker pull adrianw424/airflow:latest`
