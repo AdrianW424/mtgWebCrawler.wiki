@@ -7,3 +7,6 @@ In general, the DAG in this project is used to crawl data of MTG trading cards f
 [Bild einfügen]
 
 # Tasks of the MTGCrawler DAG
+|Task-ID|Explanation|
+|-|-|
+|||
