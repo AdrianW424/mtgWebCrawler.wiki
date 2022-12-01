@@ -20,6 +20,6 @@ In general, the DAG in this project is used to crawl data of MTG trading cards f
 |create_cards_basics_table|Creates the table _cards_basics_ in Hive, which is then populated with the data from the CSV file. Partition data is added in the process|
 |add_partition_cards_basics_table|Creates a partition for the inserted data|
 |sql_create_database|Creates the database _mtg_ in MySQL|
-|sql_query_drop_MTG_cards_basics|Deletes the _cards_basics_ table if it already exists inside the database _mtg_|
-|sql_query_create_MTG_cards_basics|Creates the table _cards_basics_ in the database _mtg_|
+|sql_query_drop_mtg_cards_basics|Deletes the _cards_basics_ table if it already exists inside the database _mtg_|
+|sql_query_create_mtg_cards_basics|Creates the table _cards_basics_ in the database _mtg_|
 |hive_to_mysql|Exports the data from the Hive table _cards_basics_ to the end-user database _cards_basics_ in MySQL|
