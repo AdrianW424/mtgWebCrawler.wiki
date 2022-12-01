@@ -12,7 +12,7 @@ This container is based on the Docker image "marcelmittelstaedt/airflow" but has
 ### Procedure (to start Docker container and get into it):
 <br>
 <br>
-`docker run -dit --name airflow -p 8080:8080 --net bigdatanet adrianw424/airflow:latest`
+````docker run -dit --name airflow -p 8080:8080 --net bigdatanet adrianw424/airflow:latest````
 <br>
 <br>
 `docker exec -it airflow bash`
