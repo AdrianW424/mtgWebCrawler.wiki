@@ -6,6 +6,8 @@ If you prefer reading a .docx document, you can download it [here](https://githu
 <br>
 To access the repository click [here](https://github.com/AdrianW424/mtgWebCrawler).
 <br>
+Do not forget to enable the respective ports in the firewall, otherwise access may not be possible. You should also enable your own IP address.
+<br>
 <br>
 
 ## Downloads
