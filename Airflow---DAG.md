@@ -5,7 +5,8 @@ For this purpose, there are DAGs. A DAG is a collection of different tasks.
 In general, the DAG in this project is used to crawl data of MTG trading cards from the internet, to prepare and store them. The individual nodes of the DAG used in this project are explained in more detail below. The code can be found [here](https://github.com/AdrianW424/mtgWebCrawler/blob/main/001_airflow/mtgcrawler.py).
 
 <p align="center">
-<img align="center" width="500" alt="image" src="https://user-images.githubusercontent.com/80892702/204936920-2509bbd0-734b-4d06-b17f-b05d4a2168ed.png">
+<img width="600px" src="https://user-images.githubusercontent.com/80892702/205128896-707af3cf-88ec-4eca-99f4-92e0dbe6c7fc.png">
+
 </p>
 
 # Tasks of the MTGCrawler DAG
