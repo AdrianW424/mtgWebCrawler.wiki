@@ -98,7 +98,7 @@ This container is completely based on the Docker image [marcelmittelstaedt/spark
 
 ## mysql
 
-This container is completely based on the official Docker image [mysql](https://hub.docker.com/_/mysql). To make the data accessible to users, it is imported into a database of RDMS MySQL. MySQL is in this container.
+This container is completely based on the official Docker image [mysql](https://hub.docker.com/_/mysql). To make the data accessible to users, it is imported into a database of the RDMS MySQL. MySQL is in this container.
 <br>
 <br>
 ### Procedure (to start Docker container and get it work):
