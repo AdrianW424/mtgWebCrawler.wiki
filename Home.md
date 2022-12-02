@@ -159,18 +159,27 @@ In this folder are the files [frontend.py](https://github.com/AdrianW424/mtgWebC
 After all containers have been started, Airflow can be accessed via the web frontend. This is done via the URL “[IP-Address/External-IP]:8080/admin”.
 <br>
 <br>
-<img align="center" src="https://user-images.githubusercontent.com/80892702/205283225-8a803a99-d473-4fb8-9c67-69036013120b.png">
+<p align="center">
+<img src="https://user-images.githubusercontent.com/80892702/205283225-8a803a99-d473-4fb8-9c67-69036013120b.png">
+
+</p>
 <br>
 <br>
 Subsequently, the DAG must be switched on. After some time the work is completed and the data from the MySQL database can be accessed using the frontend “[IP-Address/External-IP]:5000”.
 <br>
 <br>
-<img align="center" src="https://user-images.githubusercontent.com/80892702/205284725-362a938f-4b17-4fcd-90a4-a24f0e2d3f81.png">
+<p align="center">
+<img src="https://user-images.githubusercontent.com/80892702/205284725-362a938f-4b17-4fcd-90a4-a24f0e2d3f81.png">
+
+</p>
 <br>
 <br>
 In the search bar you can now enter terms to be searched for in the database. For example, "Abandon" can be entered. The result of this search is shown in the following image.
 <br>
 <br>
-<img align="center" src="https://user-images.githubusercontent.com/80892702/205283356-c724bb6b-6ce7-48ca-94fe-44b8fef3822b.png">
+<p align="center">
+<img src="https://user-images.githubusercontent.com/80892702/205283356-c724bb6b-6ce7-48ca-94fe-44b8fef3822b.png">
+
+</p>
 
 
