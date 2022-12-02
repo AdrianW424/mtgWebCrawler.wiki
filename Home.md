@@ -178,7 +178,7 @@ In the search bar you can now enter terms to be searched for in the database. Fo
 <br>
 <br>
 <p align="center">
-<img src="https://user-images.githubusercontent.com/80892702/205283356-c724bb6b-6ce7-48ca-94fe-44b8fef3822b.png">
+<img src="https://user-images.githubusercontent.com/80892702/205285842-79abb466-4aa8-4d74-9d6c-f9cbdf019b0b.png">
 
 </p>
 
